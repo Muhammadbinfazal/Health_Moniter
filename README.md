@@ -1,3 +1,4 @@
+[README.md](https://github.com/user-attachments/files/36834272/README.md)
 # Smart Temperature, Pulse and HRV Monitor
 
 An Arduino Uno project that measures **heart rate**, **heart rate variability (HRV)** and **non-contact skin temperature**, shows a live **pulse waveform** on a second screen, and sounds a **buzzer** when readings go out of range.
